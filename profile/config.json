@@ -1,0 +1,99 @@
+{
+  "username": "ncvhung2626",
+  "name": "hung nguyen",
+  "role": "FULLSTACK/AI ENGINEER",
+  "location": "ho chi minh city",
+
+  "photo": {
+    "file": "assets/photo.jpg",
+    "crop": { "left": 290, "top": 260, "width": 520, "height": 520 },
+    "grid": 40
+  },
+
+  "about": [
+    { "message": "feat: AI automation to auto-evaluate images by rules", "date": "late 2026" },
+    { "message": "feat: build e-commerce platforms", "date": "Jul 2026" },
+    { "message": "feat: snapchef, food community app (Expo + Supabase)", "date": "May 2026" },
+    { "message": "feat: WebSinhVien, student management system", "date": "Apr 2026" },
+    { "message": "feat: WebTiemTra, milk tea shop management", "date": "Dec 2025" },
+    { "message": "init: joined GitHub and started coding", "date": "Sep 2024" }
+  ],
+
+  "stack": [
+    { "name": "React", "icon": "react" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Socket.io", "icon": "socketdotio" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Supabase", "icon": "supabase" }
+  ],
+
+  "projects": [
+    {
+      "name": "WebSinhVien",
+      "repo": "ncvhung2626/WebSinhVien",
+      "url": "https://github.com/ncvhung2626/WebSinhVien",
+      "description": "Student management system: course registration, QR attendance, assignments, grades, payments and role-based dashboards.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "PostgreSQL", "QR"]
+    },
+    {
+      "name": "HaiHand Marketplace",
+      "repo": "ncvhung2626/HaiHand-Marketplace",
+      "url": "https://github.com/ncvhung2626/HaiHand-Marketplace",
+      "description": "Buy-and-sell marketplace with listings, search, favorites, orders, moderation and real-time chat.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "MongoDB"]
+    },
+    {
+      "name": "SnapChef",
+      "repo": "ncvhung2626/snapchef",
+      "url": "https://github.com/ncvhung2626/snapchef",
+      "description": "Food community app for sharing recipes, posts, reels and cooking groups.",
+      "language": "TypeScript",
+      "tags": ["Expo", "React Native", "Supabase"]
+    },
+    {
+      "name": "WebTiemTra",
+      "repo": "ncvhung2626/WebTiemTra",
+      "url": "https://github.com/ncvhung2626/WebTiemTra",
+      "description": "Milk tea shop management: menu, cart, orders, staff tools and QR codes for tables.",
+      "language": "PHP",
+      "tags": ["PHP", "MySQL", "QR Code"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/ncvhung2626/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/ncvhung2626" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/h%C6%B0ng-nguy%E1%BB%85n-b797492ba/" },
+    { "label": "Email", "icon": "email", "url": "mailto:ncvhung2626@gmail.com" }
+  ],
+
+  "portfolio": "https://ncvhung2626.github.io/",
+
+  "animation": { "cycleSeconds": 12 },
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  },
+
+  "languageColors": {
+    "TypeScript": "#3178C6", "JavaScript": "#F1E05A", "PHP": "#4F5D95", "HTML": "#E34C26",
+    "CSS": "#563D7C", "Python": "#3572A5", "Java": "#B07219", "Dart": "#00B4AB",
+    "Kotlin": "#A97BFF", "C#": "#178600", "Vue": "#41B883", "Shell": "#89E051"
+  }
+}
