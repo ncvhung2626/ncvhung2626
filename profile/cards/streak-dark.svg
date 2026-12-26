@@ -396,6 +396,7 @@ text{font-family:JBM, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace}
 <rect class="a pop d146" x="844" y="149" width="12" height="12" rx="2" fill="#5A0D12"/>
 <rect class="a pop d146" x="844" y="164" width="12" height="12" rx="2" fill="#24100F"/>
 <rect class="a pop d146" x="844" y="179" width="12" height="12" rx="2" fill="#24100F"/>
+<rect class="a pop d146" x="844" y="194" width="12" height="12" rx="2" fill="#24100F"/>
 <text x="56" y="129" font-size="12" text-anchor="end" fill="#A98F8B">Mon</text>
 <text x="56" y="159" font-size="12" text-anchor="end" fill="#A98F8B">Wed</text>
 <text x="56" y="189" font-size="12" text-anchor="end" fill="#A98F8B">Fri</text>
